@@ -1,0 +1,17 @@
+{
+  "name": "kopservice-org-workspace",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "build": {
+    "command": "node scripts/build.mjs"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kopservice-org-workspace",
+      "database_id": "REPLACE_WITH_OWN_D1_DATABASE_ID",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "kopservice-org-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test-shared.mjs",
+    "deploy": "wrangler deploy"
+  }
+}
