@@ -10,8 +10,9 @@
     {
       "binding": "DB",
       "database_name": "kopservice-org-workspace",
-      "database_id": "REPLACE_WITH_OWN_D1_DATABASE_ID",
+      "database_id": "ee04c45b-45b3-4a30-93ff-145a4e49d10f",
       "migrations_dir": "drizzle"
     }
-  ]
+  ],
+  "account_id": "c6a9644001bbf00ae8f84d9a21fd6545"
 }
